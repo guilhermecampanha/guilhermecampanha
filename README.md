@@ -1,6 +1,6 @@
 <!-- ════════════════════ BANNER ════════════════════ -->
 
-<img src="banner.svg" width="100%" alt="Guilherme Campanha e Silva — Engenharia de Dados"/>
+<img src="banner.svg" width="100%" alt="Guilherme Campanha — Engenharia de Dados"/>
 
 <!-- ════════════════ BOOT DO SISTEMA ═══════════════ -->
 
