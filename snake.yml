@@ -1,0 +1,35 @@
+name: Gerar Snake Animation
+
+on:
+  schedule:
+    # Roda todo dia à meia-noite (UTC)
+    - cron: "0 0 * * *"
+  # Permite rodar manualmente pela aba Actions
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Gerar os SVGs da cobrinha
+        uses: Platane/snk@v3
+        with:
+          # IMPORTANTE: troque pelo seu username do GitHub
+          github_user_name: guilhermecampanha
+          outputs: |
+            dist/github-snake-dark.svg?color_snake=%23A855F7&color_dots=%230D1117,%231E3A8A,%232563EB,%237C3AED,%23A855F7
+            dist/github-snake.svg?color_snake=%236D28D9&color_dots=%23EDE9FE,%23C4B5FD,%238B5CF6,%236D28D9,%234C1D95
+
+      - name: Publicar na branch output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

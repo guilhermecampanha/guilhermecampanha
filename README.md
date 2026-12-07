@@ -60,7 +60,20 @@ Buscando .... Estágio / primeira oportunidade na área de dados
 <img src="https://img.shields.io/badge/Node.js-312E81?style=for-the-badge&logo=nodedotjs&logoColor=C4B5FD"/>
 </p>
 
-> Comecei com **MySQL** no phpMyAdmin, nas primeiras aulas de banco de dados. Depois o curso migrou para **SQL Server**, e foi onde escrevi minhas primeiras consultas mais sérias. O banco de um projeto meu foi modelado em **SQLite**. Hoje estudo SQL de forma mais estruturada, sem depender de um único sistema.
+<p>
+<img src="https://img.shields.io/badge/Databricks-curso-4C1D95?style=flat-square&labelColor=161B22"/>
+<img src="https://img.shields.io/badge/Node.js-projeto_de_escola-166534?style=flat-square&labelColor=161B22"/>
+</p>
+
+**Trajetória em bancos**
+
+<p>
+<img src="https://img.shields.io/badge/MySQL-phpMyAdmin_·_início-2563EB?style=flat-square&logo=mysql&logoColor=white&labelColor=161B22"/>
+<img src="https://img.shields.io/badge/SQL_Server-curso_técnico-6D28D9?style=flat-square&labelColor=161B22"/>
+<img src="https://img.shields.io/badge/SQLite-projeto_próprio-1D4ED8?style=flat-square&logo=sqlite&logoColor=white&labelColor=161B22"/>
+<img src="https://img.shields.io/badge/SQL-estudo_atual-A855F7?style=flat-square&labelColor=161B22"/>
+<img src="https://img.shields.io/badge/Python-estudo_atual-7C3AED?style=flat-square&logo=python&logoColor=white&labelColor=161B22"/>
+</p>
 
 **No roadmap**
 
@@ -167,6 +180,9 @@ guilherme@dev:~$ _
 </a>
 <a href="#">
 <img src="https://img.shields.io/badge/LinkedIn-1E3A8A?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://instagram.com/SEU_USUARIO">
+<img src="https://img.shields.io/badge/Instagram-A855F7?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 </p>
 
