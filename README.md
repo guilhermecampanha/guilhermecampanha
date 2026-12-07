@@ -47,7 +47,7 @@ Buscando .... Estágio / primeira oportunidade na área de dados
 <img src="https://img.shields.io/badge/SQL-1E3A8A?style=for-the-badge&logo=postgresql&logoColor=DDD6FE"/>
 <img src="https://img.shields.io/badge/MySQL-2563EB?style=for-the-badge&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQLite-1D4ED8?style=for-the-badge&logo=sqlite&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL_Server-6D28D9?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL_Server-6D28D9?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Python-7C3AED?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-A855F7?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-9333EA?style=for-the-badge&logo=github&logoColor=white"/>
@@ -57,8 +57,10 @@ Buscando .... Estágio / primeira oportunidade na área de dados
 
 <p>
 <img src="https://img.shields.io/badge/Databricks-312E81?style=for-the-badge&logo=databricks&logoColor=C4B5FD"/>
-<img src="https://img.shields.io/badge/JavaScript-312E81?style=for-the-badge&logo=javascript&logoColor=C4B5FD"/>
+<img src="https://img.shields.io/badge/Node.js-312E81?style=for-the-badge&logo=nodedotjs&logoColor=C4B5FD"/>
 </p>
+
+> Comecei com **MySQL** no phpMyAdmin, nas primeiras aulas de banco de dados. Depois o curso migrou para **SQL Server**, e foi onde escrevi minhas primeiras consultas mais sérias. O banco de um projeto meu foi modelado em **SQLite**. Hoje estudo SQL de forma mais estruturada, sem depender de um único sistema.
 
 **No roadmap**
 
@@ -93,6 +95,7 @@ Buscando .... Estágio / primeira oportunidade na área de dados
 Banco de dados modelado para um projeto acadêmico: definição de schema, relacionamentos entre tabelas e consultas de apoio ao sistema.
 
 ![SQLite](https://img.shields.io/badge/SQLite-1D4ED8?style=flat-square&logo=sqlite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-166534?style=flat-square&logo=nodedotjs&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-6D28D9?style=flat-square)
 
 [Ver repositório »](#)
@@ -143,11 +146,6 @@ guilherme@dev:~$ _
 ## `>` Estatísticas
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=guilhermecampanha&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=58A6FF&text_color=C9D1D9&ring_color=8B5CF6"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guilhermecampanha&layout=compact&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=C9D1D9"/>
-
-<br><br>
 
 <img height="165" src="https://streak-stats.demolab.com?user=guilhermecampanha&hide_border=true&background=0D1117&border=0D1117&stroke=6D28D9&ring=A855F7&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=A855F7&sideLabels=8B949E&dates=8B949E"/>
 
