@@ -58,21 +58,8 @@ Buscando .... Estágio / primeira oportunidade na área de dados
 <p>
 <img src="https://img.shields.io/badge/Databricks-312E81?style=for-the-badge&logo=databricks&logoColor=C4B5FD"/>
 <img src="https://img.shields.io/badge/Node.js-312E81?style=for-the-badge&logo=nodedotjs&logoColor=C4B5FD"/>
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/Databricks-curso-4C1D95?style=flat-square&labelColor=161B22"/>
-<img src="https://img.shields.io/badge/Node.js-projeto_de_escola-166534?style=flat-square&labelColor=161B22"/>
-</p>
-
-**Trajetória em bancos**
-
-<p>
-<img src="https://img.shields.io/badge/MySQL-phpMyAdmin_·_início-2563EB?style=flat-square&logo=mysql&logoColor=white&labelColor=161B22"/>
-<img src="https://img.shields.io/badge/SQL_Server-curso_técnico-6D28D9?style=flat-square&labelColor=161B22"/>
-<img src="https://img.shields.io/badge/SQLite-projeto_próprio-1D4ED8?style=flat-square&logo=sqlite&logoColor=white&labelColor=161B22"/>
-<img src="https://img.shields.io/badge/SQL-estudo_atual-A855F7?style=flat-square&labelColor=161B22"/>
-<img src="https://img.shields.io/badge/Python-estudo_atual-7C3AED?style=flat-square&logo=python&logoColor=white&labelColor=161B22"/>
+<img src="https://img.shields.io/badge/Python-312E81?style=for-the-badge&logo=python&logoColor=C4B5FD"/>
+<img src="https://img.shields.io/badge/MySQL-312E81?style=for-the-badge&logo=mysql&logoColor=C4B5FD"/>
 </p>
 
 **No roadmap**
