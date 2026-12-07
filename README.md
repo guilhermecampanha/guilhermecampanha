@@ -22,7 +22,7 @@
 
 ## `>` Sobre mim
 
-Tenho 18 anos, sou de São Paulo e estudo na **Etec Heliópolis**, no programa **AMS — Articulação da Formação Profissional Média e Superior** do Centro Paula Souza, na habilitação de **Desenvolvimento de Sistemas**.
+Tenho 18 anos, sou de São Paulo e estudo na **Etec Heliópolis**, na habilitação de **Desenvolvimento de Sistemas** no programa **AMS — Articulação da Formação Profissional Média e Superior** do Centro Paula Souza,.
 
 O AMS é um itinerário de cinco anos: Ensino Médio com habilitação técnica na Etec e, na sequência, o curso superior em Análise e Desenvolvimento de Sistemas na Fatec, sem passar por vestibular. Estou no **2º ano**, entro no 3º em 2027 e depois sigo para a **Fatec Ipiranga**.
 
@@ -168,7 +168,7 @@ guilherme@dev:~$ _
 <a href="#">
 <img src="https://img.shields.io/badge/LinkedIn-1E3A8A?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="https://instagram.com/SEU_USUARIO">
+<a href="https://www.instagram.com/g.campx_">
 <img src="https://img.shields.io/badge/Instagram-A855F7?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 </p>
